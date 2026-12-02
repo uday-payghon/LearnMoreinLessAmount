@@ -140,6 +140,16 @@ $("#login-form").onsubmit = async (event) => {
   }
 };
 
+$("#password-toggle").onclick = (event) => {
+  const button = event.currentTarget;
+  const password = $("#password");
+  const visible = password.type === "password";
+  password.type = visible ? "text" : "password";
+  button.textContent = visible ? "Hide" : "Show";
+  button.setAttribute("aria-label", visible ? "Hide password" : "Show password");
+  button.setAttribute("aria-pressed", String(visible));
+};
+
 $("#logout").onclick = async () => {
   try {
     await api("/api/logout", "POST");

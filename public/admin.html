@@ -21,7 +21,19 @@
       <h1>Admin <em>login.</em></h1>
       <p>Manage your course blocks, bundle price and enrollment form.</p>
       <form id="login-form">
-        <label for="password">Admin password</label><input id="password" type="password" autocomplete="current-password" required=""><button class="btn primary full" type="submit">Sign in ↗</button>
+        <label for="password">Admin password</label>
+        <div class="password-field">
+          <input id="password" type="password" autocomplete="current-password" required>
+          <button
+            class="password-toggle"
+            id="password-toggle"
+            type="button"
+            aria-label="Show password"
+            aria-controls="password"
+            aria-pressed="false"
+          >Show</button>
+        </div>
+        <button class="btn primary full" type="submit">Sign in ↗</button>
         <p id="login-error" class="error" role="alert"></p>
       </form>
     </section>

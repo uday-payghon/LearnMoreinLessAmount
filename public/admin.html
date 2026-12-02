@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin — LearnMoreinLessAmount</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <header class="nav">
+    <div class="shell nav-inner">
+      <a href="/" class="brand"><span class="logo">L<span>↗</span></span><span>LearnMore<span class="accent">in</span>LessAmount<small>ADMIN WORKSPACE</small></span></a><a class="btn small secondary" href="/">View website ↗</a>
+    </div>
+  </header>
+  <main class="shell admin-main">
+    <section id="login" class="login-card">
+      <div class="eyebrow">
+        PRIVATE WORKSPACE
+      </div>
+      <h1>Admin <em>login.</em></h1>
+      <p>Manage your course blocks, bundle price and enrollment form.</p>
+      <form id="login-form">
+        <label for="password">Admin password</label><input id="password" type="password" autocomplete="current-password" required=""><button class="btn primary full" type="submit">Sign in ↗</button>
+        <p id="login-error" class="error" role="alert"></p>
+      </form>
+    </section>
+    <section id="dashboard" hidden="">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">
+            YOUR CONTROL CENTER
+          </div>
+          <h1>Manage <em>your site.</em></h1>
+          <p>Changes go live after you save them.</p>
+        </div><button id="logout" class="btn secondary small">Sign out</button>
+      </div>
+      <div class="admin-stats">
+        <div>
+          <small>COURSE BLOCKS</small><strong id="total">0</strong>
+        </div>
+        <div>
+          <small>PUBLISHED</small><strong id="published">0</strong>
+        </div>
+        <div>
+          <small>BUNDLE PRICE</small><strong id="stat-price">Not set</strong>
+        </div>
+      </div>
+      <section class="admin-panel">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              01 / WEBSITE SETTINGS
+            </div>
+            <h2>Bundle & enrollment</h2>
+          </div>
+        </div>
+        <form id="settings-form" class="form-grid">
+          <label>Bundle price (INR)<input name="price" type="number" min="0" max="99999999" step="0.01" placeholder="Set your price"></label><label>Google Form URL<input name="form_url" type="url" placeholder="https://forms.gle/..."></label><label>Contact email<input name="contact_email" type="email" placeholder="support@example.com"></label><label>Hero announcement<input name="announcement" maxlength="150"></label><label class="wide">Hero description
+          <textarea name="description" rows="3" maxlength="500"></textarea></label><label class="wide">Enrollment / payment note
+          <textarea name="payment_note" rows="3" maxlength="500"></textarea></label>
+          <div class="wide">
+            <button class="btn primary" type="submit">Save website settings ↗</button><span id="settings-status" class="form-status" role="status"></span>
+          </div>
+        </form>
+      </section>
+      <section class="admin-panel">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              02 / COURSE BLOCKS
+            </div>
+            <h2>Course catalog</h2>
+            <p>Sample blocks are drafts. Only publish courses you have permission to distribute.</p>
+          </div><button class="btn primary small" id="add-course">+ Add course</button>
+        </div>
+        <div id="admin-courses" class="admin-courses"></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="course-dialog">
+    <form id="course-form">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">
+            COURSE EDITOR
+          </div>
+          <h2 id="dialog-title">Add course</h2>
+        </div><button type="button" class="btn secondary small" id="close-dialog" aria-label="Close editor">×</button>
+      </div>
+      <div class="form-grid">
+        <label>Course title<input name="title" required="" maxlength="120"></label><label>Category<input name="category" required="" maxlength="60" placeholder="Development"></label><label class="wide">Description
+        <textarea name="description" required="" rows="3" maxlength="500"></textarea></label><label class="wide">Topics (comma-separated)<input name="topics" placeholder="HTML, CSS, JavaScript" maxlength="200"></label><label>Skill level<input name="level" placeholder="Beginner" maxlength="60"></label><label>Card icon<select name="icon">
+          <option value="book">
+            Book
+          </option>
+          <option value="code">
+            Code
+          </option>
+          <option value="layers">
+            Layers
+          </option>
+          <option value="spark">
+            Spark
+          </option>
+          <option value="shield">
+            Shield
+          </option>
+          <option value="cloud">
+            Cloud
+          </option>
+          <option value="target">
+            Target
+          </option>
+        </select></label><label class="wide">Optional course-specific Google Form<input name="form_url" type="url" placeholder="Leave blank to use bundle form"></label><label class="wide check"><input name="published" type="checkbox"> Publish on the website</label>
+      </div>
+      <p class="error" id="course-error" role="alert"></p><button type="submit" class="btn primary full">Save course ↗</button>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden=""></div>
+</body>
+</html>

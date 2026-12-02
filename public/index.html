@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="LearnMoreinLessAmount — explore a curated learning bundle and enroll through our student form.">
+  <title>LearnMoreinLessAmount — More skills. Less spend.</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="student-site">
+  <header class="nav site-header">
+    <div class="shell nav-inner">
+      <a class="brand" href="/" aria-label="LearnMoreinLessAmount home">
+        <span class="logo">L<span aria-hidden="true">↗</span></span>
+        <span>LearnMore<span class="accent">in</span>LessAmount<small>THE LEARNING COLLECTIVE</small></span>
+      </a>
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+      >
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+        <a href="#courses">Courses</a>
+        <a href="#bundle">The bundle</a>
+        <a href="#how">How it works</a>
+        <a href="#feedback">Student feedback</a>
+        <a class="btn primary mobile-nav-cta enroll" href="#bundle">
+          Get access <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+      <a class="btn small primary enroll nav-cta" href="#bundle">Get access <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="hero-grid"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow pill">
+            <span class="pulse" aria-hidden="true"></span>
+            <span id="announcement">ONE PACK. MANY POSSIBILITIES.</span>
+          </div>
+          <h1>Learn more.<br>
+          Spend <em>less.</em></h1>
+          <p class="hero-lead" id="description">Build real skills with a thoughtfully organized collection of learning resources, recorded lessons and practical projects.</p>
+          <div class="actions">
+            <a class="btn primary enroll" href="#bundle">Unlock the bundle <span aria-hidden="true">↗</span></a>
+            <a class="btn secondary" href="#courses">Explore courses <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="micro">
+            <span><span aria-hidden="true">✓</span> Learn at your pace</span>
+            <span><span aria-hidden="true">✓</span> One place to start</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit1"></div>
+          <div class="orbit orbit2"></div>
+          <div class="float-card float-top">
+            <span class="mini-icon">↗</span>
+            <div>
+              <b>Level up.</b><small>Build your next skill</small>
+            </div>
+          </div>
+          <div class="stack-card back-two"></div>
+          <div class="stack-card back-one"></div>
+          <div class="stack-card main-card">
+            <div class="card-top">
+              <span class="tiny">THE ALL-IN-ONE PACK</span>
+              <span class="live-dot"></span>
+            </div>
+            <div class="art-icon">
+              <svg viewBox="0 0 160 130" fill="none">
+                <path d="M80 13 148 50 80 87 12 50 80 13Z" stroke="currentColor" stroke-width="2"></path>
+                <path d="M12 65 80 102 148 65M12 80 80 117 148 80" stroke="currentColor" stroke-width="2"></path>
+                <path d="M80 13v74M12 50h136" stroke="currentColor" stroke-opacity=".22"></path>
+                <circle cx="80" cy="50" r="11" fill="currentColor"></circle>
+              </svg>
+            </div>
+            <div class="art-bottom">
+              <strong>Skills, stacked.</strong>
+              <span>ONE BUNDLE / YOUR FUTURE</span>
+            </div>
+          </div>
+          <div class="float-card float-bottom">
+            <span class="mini-icon">◎</span>
+            <div>
+              <b id="hero-count">Explore</b>
+              <small>in the course library</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="strip">
+      <div class="shell strip-inner">
+        <span>MADE FOR YOUR NEXT CHAPTER</span>
+        <span><b>Explore</b> at your own pace</span>
+        <span><b>Build</b> practical skills</span>
+        <span><b>Start</b> with one clear step</span>
+      </div>
+    </section>
+    <section id="courses" class="section shell">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">
+            01 / THE COURSE LIBRARY
+          </div>
+          <h2>Skills worth <em>learning.</em></h2>
+          <p>Explore the courses included in our learning collection.</p>
+        </div>
+        <span class="count" id="course-count" aria-live="polite">0 courses</span>
+      </div>
+      <div class="filters" id="filters" aria-label="Filter courses"></div>
+      <div class="course-grid" id="course-grid" aria-live="polite">
+        <p>Loading the course library…</p>
+      </div>
+    </section>
+    <section class="section bundle-section" id="bundle">
+      <div class="shell bundle">
+        <div>
+          <div class="eyebrow">02 / THE BETTER WAY TO LEARN</div>
+          <h2>One bundle.<br>
+          <em>More possibilities.</em></h2>
+          <p>A single enrollment for the courses listed in the bundle. Check the form for the final inclusions, access duration and payment details.</p>
+          <div class="bundle-features">
+            <span><span aria-hidden="true">✓</span> Curated course collection</span>
+            <span><span aria-hidden="true">✓</span> Recorded learning resources, where included</span>
+            <span><span aria-hidden="true">✓</span> Student enrollment & payment instructions</span>
+          </div>
+        </div>
+        <div class="price-card">
+          <div class="eyebrow">
+            THE ALL-IN-ONE PACK
+          </div>
+          <div id="price" class="price">
+            Coming soon
+          </div>
+          <p id="price-caption">Price will be announced.</p>
+          <a class="btn primary enroll full" href="#enrollment-note">Enroll now <span aria-hidden="true">↗</span></a>
+          <small id="enrollment-note">Enrollment link coming soon.</small>
+        </div>
+      </div>
+    </section>
+    <section class="section shell" id="how">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">03 / YOUR NEXT MOVE</div>
+          <h2>Start in <em>three steps.</em></h2>
+        </div>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Explore the pack</h3>
+          <p>Review the course catalog and the published bundle details.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Fill the student form</h3>
+          <p>Share your enrollment information in the Google Form and follow the payment instructions provided.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Get access details</h3>
+          <p>After payment verification, the team provides the confirmed learning access instructions.</p>
+        </article>
+      </div>
+    </section>
+    <section class="feedback-section" id="feedback" aria-labelledby="feedback-title">
+      <div class="shell">
+        <div class="feedback-panel">
+          <div class="feedback-art" aria-hidden="true">
+            <span class="feedback-orbit feedback-orbit-one"></span>
+            <span class="feedback-orbit feedback-orbit-two"></span>
+            <span class="feedback-symbol">“</span>
+            <span class="feedback-spark feedback-spark-one">✳</span>
+            <span class="feedback-spark feedback-spark-two">✦</span>
+          </div>
+          <div class="feedback-copy">
+            <div class="eyebrow">04 / STUDENT FEEDBACK</div>
+            <h2 id="feedback-title">Your voice helps<br><em>shape what’s next.</em></h2>
+            <p class="feedback-empty">
+              No student feedback has been shared yet. When it is, this space will feature
+              real experiences—not placeholder reviews.
+            </p>
+            <div class="feedback-action">
+              <a class="btn secondary" id="feedback-link" href="#feedback" hidden>
+                Share feedback <span aria-hidden="true">↗</span>
+              </a>
+              <p id="feedback-note" class="feedback-note">
+                Feedback contact coming soon. The site owner can add a contact email in
+                the admin settings.
+              </p>
+            </div>
+          </div>
+          <div class="feedback-mark" aria-hidden="true">REAL VOICES<br>ONLY</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <a class="brand" href="/">
+        <span class="logo">L<span aria-hidden="true">↗</span></span>
+        <span>LearnMore<span class="accent">in</span>LessAmount<small>LEARN SMARTER. GO FURTHER.</small></span>
+      </a>
+      <p>© <span id="year"></span> LearnMoreinLessAmount.<br>
+      Course availability and access terms are subject to the enrollment details.<br>
+      Managed & developed by @uday-payghon</p>
+      <div>
+        <a id="contact" hidden>Contact</a>
+        <a href="/admin">Admin login ↗</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" hidden=""></div>
+</body>
+</html>
